@@ -80,6 +80,4 @@ The code pattern hosted at https://github.com/IBM/model-evaluation-workbenchshow
 
 # Links
 * [**Natural Language Classifier**](https://console.bluemix.net/catalog/services/natural-language-classifier)
-* [**Watson Studio**](https://www.ibm.com/cloud/watson-studio)
-* [**Object Storage**](https://www.ibm.com/cloud/watson-studio)
 * [**IBM Visual Recognition Service**](https://www.ibm.com/cloud/watson-visual-recognition)
