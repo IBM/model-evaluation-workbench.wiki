@@ -91,9 +91,10 @@ High level steps involved in comparing the models is
 - Application comes up with recommendations, ROC curve and summary statistics for all the configured models on single dashboard screen to enable user for selecting the best performing model.
 - These statistics can be used for fine tuning model's parameters and selecting the best-performing model.
  
-Note: Multiple Models Support: User can configure multiple models for Watson cognitive service in workbench and compare them for selecting the best performing models.
+Note: 
+`Multiple Models Support: User can configure multiple models for Watson cognitive service in workbench and compare them for selecting the best performing models.`
 
-In case you want to use any open source or readily available models to your requirements, then this pattern which demonstrates `Model Evaluation Workbench` application should help you to evaluate the performance from various models(currently it supports <5 models).
+In case you want to use any open source or readily available models for your requirements, then this pattern which demonstrates `Model Evaluation Workbench` application should help you to evaluate the performance from various models(currently it supports <5 models).
 
 
 # Links
