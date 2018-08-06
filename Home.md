@@ -90,13 +90,10 @@ High level steps involved in comparing the models is
 - Application comes up with recommendations, ROC curve and summary statistics for all the configured models on single dashboard screen to enable user for selecting the best performing model.
 - These statistics can be used for fine tuning model's parameters and selecting the best-performing model.
  
-Note: 
-
-`Multiple Models Support - User can configure multiple models for Watson cognitive service in workbench and compare them for selecting the best performing models.`
-
-In case you want to use any open source or readily available models for your requirements, then this pattern which demonstrates `Model Evaluation Workbench` application should help you to evaluate the performance from various models(currently it supports <5 models).
+This code pattern can be extended to support other types of machine learning models.
 
 
 # Links
 * [**Natural Language Classifier**](https://console.bluemix.net/catalog/services/natural-language-classifier)
-* [**IBM Visual Recognition Service**](https://www.ibm.com/cloud/watson-visual-recognition)
+* [**IBM Cloud Object Storage**](https://console.bluemix.net/catalog/infrastructure/cloud-object-storage)
+
