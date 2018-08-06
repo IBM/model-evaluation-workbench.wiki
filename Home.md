@@ -19,7 +19,7 @@ Machine learning models are numerous and are being created for achieving a speci
 
 # Author
 
-By [Naveen Sharma](naveen.sharma@in.ibm.com), [Mohammad Arshad](	mohd.arshad@in.ibm.com), [Muralidhar Chavan](https://www.linkedin.com/in/muralidhar-chavan-3335b638/), [Srikanth Manne](srikanth.manne@in.ibm.com)
+By [Srikanth Manne](srikanth.manne@in.ibm.com), [Muralidhar Chavan](https://www.linkedin.com/in/muralidhar-chavan-3335b638/), [Naveen Sharma](naveen.sharma@in.ibm.com), [Mohammad Arshad](mohd.arshad@in.ibm.com)
 
 # Code
 
