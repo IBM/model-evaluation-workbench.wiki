@@ -81,7 +81,7 @@ We will use Java, Watson Cognitive models(Natural Language Classifier).
 # Blog
 
 Cognitive models are widely developed and are available as an open source to consume. Now, the question is which model is going to be the right fit for your requirement.
-The code pattern hosted at https://github.com/IBM/model-evaluation-workbenchshowcases demonstrates to Compare different Watson cognitive service models and selecting the threshold and best-performing machine learning model.
+The code pattern hosted at [showcases](https://github.com/IBM/model-evaluation-workbench) demonstrates to Compare different Watson cognitive service models and selecting the threshold and best-performing machine learning model.
 
 In machine learning world numerous models are being created for achieving a specific task. With so many models available, how can one decide which model to use? Which model is performing better? What are the various performance parameters for different models? This code pattern shows you a way to compare Watson Cognitive services models so as to decide which model performs better for a particular set of data. It provides user a platform to configure models, provide input data, execute and prepare performance evaluation statistics such as [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix) and [ROC curve](https://en.wikipedia.org/wiki/Receiver_operating_characteristic).
 
