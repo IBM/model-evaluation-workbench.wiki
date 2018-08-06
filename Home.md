@@ -1,11 +1,11 @@
 Welcome to the model-evaluation-workbench wiki!
 # Short Name
 
-Cognitive Model Evaluation
+Cognitive Model Evaluation Workbench
 
 # Short Description
 
-Compare different Watson cognitive service models and selecting the best-performing machine learning model.
+This code pattern compares Watson cognitive service models and shows various performance metrics of these models to help users to choose the model that fits their requirement.
 
 
 # Offering Type
@@ -35,15 +35,11 @@ By [Naveen Sharma](naveen.sharma@in.ibm.com), [Mohammad Arshad](	mohd.arshad@in.
 
 # Overview
 
-This code pattern details about Watson cognitive service models performance evaluation. 
-Watson Model Evaluation Workbench application helps user a platform to configure, execute and test user's cognitive model for tools supported Watson cognitive services, prepare performance evaluation data and calculate performance statistics such as confusion matrix and ROC curve.
-Not all model performs the same. This pattern is to evaluate which model can be performed better.
+This code pattern details about Watson cognitive service models performance evaluation and comparison.
+Watson Model Evaluation Workbench application helps user with a platform to configure, execute and test cognitive models, prepare performance evaluation metrics and calculate performance statistics such as confusion matrix and ROC curve.
+Different models perform differently for a given set of data. This code pattern help retrieve performance parameters of models and evaluates models so it helps users to decide which model to consider for their requirements.
 
-By the end of this code pattern reading, one will be able to compare different Watson cognitive service models and selecting the threshold and best-performing machine learning model.
-
-
-We will use Java, Watson Cognitive models(Natural Language Classifier). 
-
+This code pattern uses Java Liberty runtime, Watson Natural Language Classifier & IBM Cloud Object Storage.
 
 
 # Flow
@@ -82,24 +78,20 @@ In machine learning world numerous models are being created for achieving a spec
 Now, the question is which model is going to be the right fit for your requirement.
 
 This code pattern shows you a way to compare Watson Cognitive services models so as to decide which model performs better for a particular set of data. It provides user a platform to configure models, provide input data, execute and prepare performance evaluation statistics such as [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix) and [ROC curve](https://en.wikipedia.org/wiki/Receiver_operating_characteristic).
+Workbench provides Recommendations, ROC curve and summary statistics for all the configured model on single dashboard screen to enable user for selecting the best performing model.
 
-The code pattern hosted at [showcases](https://github.com/IBM/model-evaluation-workbench) demonstrates to Compare different Watson cognitive service models and selecting the threshold and best-performing machine learning model.
 
-After going through this code pattern, you should be able to:
-- Create and deploy Watson services models
-- Configure model evaluation workbench to compare specific models and provide and test data.
-- Understand model evaluation parameters and know which model best suits your needs.
+The [code pattern](https://github.com/IBM/model-evaluation-workbench) demonstrates a way to compare Watson cognitive service models.
 
-IBM Cognitive services such as Watson Natural Language Classifier, which are used in this code pattern, provide features such as
-
-* Natural Language Classifier can help your application understand the language of short texts and make predictions about how to handle them. A classifier learns from your example data and then can return information for texts that it is not trained on.
-You can use Natural Language Classifier in many different applications and industries. Here are some examples:
-    - Banking and finance 
-    - Higher Education and Government
-    - E-commerce and Retail
-    - Services: Categorize service queries, messages, and responses to help address problems 
-    - Social media: Organize tweets, email, posts, and shares into categories or themes.
-    - Talent solutions: Analyze resumés and applications to derive deeper meaning.
+High level steps involved in comparing the models is
+- Create models or use available models that are to be compared. 
+- Develop an application which can consume these models.
+- Upload the Test data with the ground truth for their supported Watson cognitive service.
+- Application will compare these models that are consumed based on the real data.
+- Application comes up with recommendations, ROC curve and summary statistics for all the configured models on single dashboard screen to enable user for selecting the best performing model.
+- These statistics can be used for fine tuning model's parameters and selecting the best-performing model.
+ 
+Note: Multiple Models Support: User can configure multiple models for Watson cognitive service in workbench and compare them for selecting the best performing models.
 
 In case you want to use any open source or readily available models to your requirements, then this pattern which demonstrates `Model Evaluation Workbench` application should help you to evaluate the performance from various models(currently it supports <5 models).
 
