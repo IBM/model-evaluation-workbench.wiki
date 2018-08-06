@@ -55,16 +55,16 @@ We will use Java, Watson Cognitive models(Natural Language Classifier).
 ![WKSCreateProject](https://github.com/IBM/model-evaluation-workbench/blob/master/Images/Reference_Architecture.png)
 
 
-- 1.User uses the client device(mobile, tablets, etc.,) to access the application.
-- 2. Client Invokes the URL.
-- 3. Parsing Input test data.
-- 4. Invoke adapter which calls the Cognitive service models(NLC, NLU, etc.,)
-- 5. Parsing the Cognitive model service configuration.
-- 6. Connect to Cognitive model services.
-- 7. Gets response from Cognitie services.
-- 8. Compares Input data with cognitive model results and do performance evaluation(ROC Curve, etc.)
-- 9. Performance analysis is shown on UI.
-- 10. User consumes the performance analysis results.
+1. User launches the application.
+2. Cloud authenticates the request and redirects it to the application.
+3. Parses input data provided for evaluating the models.
+4. Invokes adapter which calls cognitive services like Natural Language Classifier, Natural Language Understanding, etc.
+5. Parses the cognitive model services configuration.
+6. Connects to cognitive services.
+7. Gets response from cognitive services.
+8. Compares the expected result with actual result and does performance evaluation.
+9. Performance results are sent back to client devices
+10. Performance analysis is shown on UI
 
 
 # Included components
