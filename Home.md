@@ -14,7 +14,14 @@ Artificial Intelligence
 
 # Introduction
 
-This code pattern details about the Watson Model Evaluation Workbench which provides user a platform to configure, execute and test user's cognitive model for tools supported Watson cognitive services, prepare performance evaluation data and calculate performance statistics such as confusion matrix and ROC curve. Finally, one can choose the best performing model.
+Machine learning models are algorithms that are trained for a particular set of data. E.g. y = mx + c is an algorithm, whereas y = 2x + 3 is a model. You provide input to a model and it gives a response.
+In machine learning world numerous models are being created for achieving a specific task. With so many models available, how can one decide which model to use? Which model is performing better? What are the various performance parameters for different models? This code pattern shows you a way to compare Watson Cognitive services models so as to decide which model performs better for a particular set of data. It provides user a platform to configure models, provide input data, execute and prepare performance evaluation statistics such as [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix) and [ROC curve](https://en.wikipedia.org/wiki/Receiver_operating_characteristic).
+
+After going through this code pattern, you should be able to:
+- Create and deploy Watson services models
+- Configure model evaluation workbench to compare specific models and provide and test data.
+- Understand model evaluation parameters and know which model best suits your needs.
+
 
 # Author
 
@@ -74,8 +81,15 @@ We will use Java, Watson Cognitive models(Natural Language Classifier).
 # Blog
 
 Cognitive models are widely developed and are available as an open source to consume. Now, the question is which model is going to be the right fit for your requirement.
-
 The code pattern hosted at https://github.com/IBM/model-evaluation-workbenchshowcases demonstrates to Compare different Watson cognitive service models and selecting the threshold and best-performing machine learning model.
+
+In machine learning world numerous models are being created for achieving a specific task. With so many models available, how can one decide which model to use? Which model is performing better? What are the various performance parameters for different models? This code pattern shows you a way to compare Watson Cognitive services models so as to decide which model performs better for a particular set of data. It provides user a platform to configure models, provide input data, execute and prepare performance evaluation statistics such as [confusion matrix](https://en.wikipedia.org/wiki/Confusion_matrix) and [ROC curve](https://en.wikipedia.org/wiki/Receiver_operating_characteristic).
+
+After going through this code pattern, you should be able to:
+- Create and deploy Watson services models
+- Configure model evaluation workbench to compare specific models and provide and test data.
+- Understand model evaluation parameters and know which model best suits your needs.
+
 
 
 # Links
