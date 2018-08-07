@@ -94,6 +94,5 @@ This code pattern can be extended to support other types of machine learning mod
 
 
 # Links
-* [**Natural Language Classifier**](https://console.bluemix.net/catalog/services/natural-language-classifier)
-* [**IBM Cloud Object Storage**](https://console.bluemix.net/catalog/infrastructure/cloud-object-storage)
-
+* [**Analyzing machine learning model performance**](https://console.bluemix.net/docs/services/watson-knowledge-studio/evaluate-ml.html#evaluate-ml)
+* [**Artificial Intelligence**](https://www.ibm.com/services/artificial-intelligence)
