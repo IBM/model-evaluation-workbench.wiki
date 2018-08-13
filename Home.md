@@ -1,7 +1,7 @@
 Welcome to the model-evaluation-workbench wiki!
 # Short Name
 
-Cognitive Model Evaluation Workbench
+Performance Evaluation of Machine Learning Models
 
 # Short Description
 
