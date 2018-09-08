@@ -31,7 +31,7 @@ By [Srikanth Manne](srikanth.manne@in.ibm.com), [Muralidhar Chavan](https://www.
 
 # Video
 
-* [Performance evaluation of machine learning models](https://www.youtube.com/watch?v=VkgqjqBnvWo&feature=youtu.be)
+* https://www.youtube.com/watch?v=VkgqjqBnvWo
 
 # Overview
 
